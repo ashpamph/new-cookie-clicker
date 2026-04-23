@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<br>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <h1 id="title" class="font-weight-bold">Cookie Clicker</h1>
+                        <p id="cookieCountText" class="h4">Cookies: 0</p>
+                    </div>
+
+                    <div class="text-center mb-5">
+                        <button id="addCookieBtn" class="btn btn-outline-warning rounded-circle p-4 shadow" onclick="play()" value="PLAY">
+                            <img
+                                src="{{ url_for('static', filename='media/smug_cookie.gif') }}"
+                                alt="Cookie"
+                                class="img-fluid"
+                                style="max-width: 120px;"
+                                draggable="false"
+                            >
+                        </button>
+                        <audio id="clickCookie" src="{{ url_for('static', filename='media/cookie.mp3') }}"></audio>
+                    </div>
+
+                    <div class="row justify-content-center" >
+                        <div class="col-md-6">
+                            <div class="card shadow-sm" style="background-color: #Ab784E;">
+                                <div class="card-body">
+                                    <h2 class="card-title mb-3">Stats</h2>
+                                    <p id="grandmaCountText">Grandmas: 0</p>
+                                    <p id="diamondSwordCountText">Diamond Swords: 0</p>
+                                    <p id="heartCountText">Hearts: 0</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <br>
+
+                    <div class="d-flex justify-content-center">
+                        <a href="{{ url_for('shop') }}" class="btn btn-success w-25 mt-4 ml-4">
+                            Go to Shop
+                        </a>
+                        <button
+                            id="resetGameBtn"
+                            class="btn btn-outline-danger w-25 mt-4 ml-4"
+                        >
+                            Reset Game
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

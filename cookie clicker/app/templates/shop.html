@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% block title %}Shop{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <h1 id="title" class="font-weight-bold">Shop</h1>
+                        <p id="cookieCountText" class="h4">Cookies: 0</p>
+                    </div>
+                
+                    <div class="row justify-content-center">
+                        <div class="col-md-6">
+                            <div class="card shadow-sm">
+                                <div class="card-body"style="background-color: #Ab784E;">
+                                    <h2 class="card-title mb-3">Stats</h2>
+                                    <p id="grandmaCountText">Grandmas: 0</p>
+                                    <p id="diamondSwordCountText">Diamond Swords: 0</p>
+                                    <p id="heartCountText">Hearts: 0</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <br>
+
+                    <div class="mb-4">
+                        <h5>Grandma</h5>
+                        <img
+                            src="{{ url_for('static', filename='media/grandma.png') }}"
+                            class="img-fluid mb-2"
+                            style="max-width: 80px;"
+                        >
+                        <button id="purchaseGrandmaBtn" class="btn btn-outline-dark w-100">
+                            Purchase for 50 cookies
+                        </button>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5>Diamond Sword</h5>
+                        <img
+                            src="{{ url_for('static', filename='media/diamond_sword.png') }}"
+                            class="img-fluid mb-2"
+                            style="max-width: 80px;"
+                        >
+                        <button id="purchaseDiamondSwordBtn" class="btn btn-outline-dark w-100">
+                            Purchase for 250 cookies
+                        </button>
+                    </div>
+
+                    <div>
+                        <h5>Heart</h5>
+                        <img
+                            src="{{ url_for('static', filename='media/heart.png') }}"
+                            class="img-fluid mb-2"
+                            style="max-width: 80px;"
+                        >
+                        <button id="purchaseHeartBtn" class="btn btn-outline-dark w-100">
+                            Purchase for 500 cookies
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

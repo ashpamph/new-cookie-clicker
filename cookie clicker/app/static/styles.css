@@ -1,0 +1,8 @@
+#addCookieBtn:active {
+    transform: scale(0.95);
+}
+
+body { 
+    cursor: url("/static/media/cookie.png"), auto; 
+    background-image: url("/static/media/confetti-girl-scout.gif");
+}

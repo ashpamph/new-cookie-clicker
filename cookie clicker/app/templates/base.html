@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cookie Clicker | {% block title %}{% endblock %}</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+    <!-- Bootstrap -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+        crossorigin="anonymous"
+    >
+</head>
+
+<body>
+    <header class="navbar navbar-dark py-3" style="background-color: #4C270E;">
+        <div class="container">
+            <div class="row w-100 align-items-center">
+    
+                <div class="col-4 text-left">
+                    <a class="text-light" href="{{ url_for('home') }}">Home</a>
+                </div>
+    
+                <div class="col-4 text-center">
+                    <a class="text-light font-weight-bold h5 mb-0" href="{{ url_for('home') }}">
+                        Cookie Clicker
+                    </a>
+                </div>
+    
+                <div class="col-4 text-right">
+                    <a class="text-light" href="{{ url_for('shop') }}">Shop</a>
+                </div>
+    
+            </div>
+        </div>
+    </header>
+
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="text-center mt-5 text-muted">
+        <p>&copy; 2026 Game Jam</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
